@@ -1,0 +1,108 @@
+/* Estilos globais para o corpo da página */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5; /* Um cinza claro suave */
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Centraliza verticalmente */
+  justify-content: center;
+  min-height: 100vh; /* Garante que o body ocupe a altura total da tela */
+  padding: 20px; /* Espaçamento interno */
+  box-sizing: border-box; /* Inclui padding e borda no tamanho total */
+}
+
+/* Container principal da aplicação */
+.App {
+  background-color: #ffffff; /* Fundo branco para o cartão principal */
+  border-radius: 12px; /* Cantos arredondados */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  padding: 30px;
+  width: 100%;
+  max-width: 500px; /* Largura máxima para centralizar bem em telas maiores */
+  text-align: center;
+}
+
+/* Estilo do cabeçalho */
+.App-header h1 {
+  color: #333; /* Cor do texto */
+  margin-bottom: 25px;
+  font-size: 2.2em;
+  font-weight: 600;
+}
+
+/* Estilo do formulário de adição de tarefas */
+form {
+  display: flex;
+  gap: 10px; /* Espaço entre o input e o botão */
+  margin-bottom: 30px;
+}
+
+/* Estilo do campo de input */
+input[type="text"] {
+  flex-grow: 1; /* Faz o input ocupar o máximo de espaço possível */
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1em;
+  outline: none; /* Remove o contorno ao focar */
+  transition: border-color 0.2s ease-in-out;
+}
+
+input[type="text"]:focus {
+  border-color: #007bff; /* Borda azul ao focar */
+}
+
+/* Estilo do botão de adicionar */
+button[type="submit"] {
+  padding: 12px 20px;
+  background-color: #007bff; /* Azul vibrante */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 500;
+  transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3; /* Azul mais escuro ao passar o mouse */
+  transform: translateY(-2px); /* Efeito de "levantar" */
+}
+
+button[type="submit"]:active {
+  transform: translateY(0); /* Volta ao normal ao clicar */
+}
+
+/* Estilo da lista de tarefas */
+ul {
+  list-style: none; /* Remove os marcadores de lista */
+  padding: 0;
+  text-align: left; /* Alinha o texto da lista à esquerda */
+}
+
+li {
+  background-color: #f9f9f9; /* Fundo mais claro para cada item */
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  font-size: 1.1em;
+  color: #555;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* Sombra suave para os itens */
+}
+
+/* Estilo para mensagens de feedback (carregando/erro) */
+p {
+  color: #666;
+  font-style: italic;
+  margin-top: -15px; /* Ajusta a posição */
+  margin-bottom: 20px;
+}
